@@ -1,0 +1,13 @@
+{
+  "name": "tokidoki-komeko",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "sass assets/scss/main.scss assets/css/main.css --style=expanded",
+    "watch": "sass assets/scss/main.scss assets/css/main.css --watch --style=expanded"
+  },
+  "devDependencies": {
+    "sass": "^1.93.3"
+  }
+}
+

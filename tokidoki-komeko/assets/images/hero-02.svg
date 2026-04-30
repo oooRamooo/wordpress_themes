@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720">
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#fffaf3"/><stop offset="1" stop-color="#f7d7b5"/></linearGradient><filter id="n"><feTurbulence baseFrequency=".75" numOctaves="3" seed="5"/><feColorMatrix type="saturate" values=".35"/><feBlend in="SourceGraphic" mode="multiply"/></filter></defs>
+  <rect width="960" height="720" fill="url(#bg)"/>
+  <rect x="160" y="210" width="320" height="330" rx="26" fill="#f3c37b" filter="url(#n)"/>
+  <rect x="450" y="160" width="320" height="390" rx="28" fill="#ffd891" filter="url(#n)"/>
+  <path d="M450 375l-120 120h120z" fill="#eeb86d"/>
+  <circle cx="610" cy="320" r="74" fill="#fff5dc"/>
+  <circle cx="320" cy="345" r="58" fill="#fff5dc"/>
+</svg>
+

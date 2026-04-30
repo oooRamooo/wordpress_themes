@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720">
+  <defs><radialGradient id="g" cx="55%" cy="38%"><stop stop-color="#fff7dc"/><stop offset=".55" stop-color="#f7c77b"/><stop offset="1" stop-color="#d89142"/></radialGradient><filter id="n"><feTurbulence baseFrequency=".9" numOctaves="4" seed="2"/><feColorMatrix type="saturate" values=".25"/><feBlend in="SourceGraphic" mode="multiply"/></filter></defs>
+  <rect width="960" height="720" fill="#fbefe1"/>
+  <ellipse cx="560" cy="450" rx="380" ry="110" fill="#fff" opacity=".7"/>
+  <circle cx="575" cy="350" r="270" fill="url(#g)" filter="url(#n)"/>
+  <circle cx="585" cy="300" r="90" fill="#fff5d2"/>
+  <rect x="540" y="278" width="330" height="285" rx="8" fill="#f3b86b" filter="url(#n)"/>
+  <path d="M555 282c75 30 202 28 300 0" fill="none" stroke="#ffe2a7" stroke-width="20"/>
+</svg>
+

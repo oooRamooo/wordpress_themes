@@ -1,0 +1,168 @@
+@use "../base/variables";
+
+.site-shell {
+  overflow: clip;
+}
+
+.site-main {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.section {
+  width: min(100% - 40px, variables.$content);
+  margin-inline: auto;
+  padding: 72px 0;
+}
+
+.section__heading {
+  margin-bottom: 28px;
+
+  h1,
+  h2 {
+    margin: 0;
+    font-size: clamp(1.75rem, 3vw, 2.6rem);
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.55;
+  }
+}
+
+.section__heading--center {
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: variables.$color-accent;
+  font-family: variables.$font-sans;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 28px;
+  border: 1px solid rgba(63, 52, 43, 0.3);
+  border-radius: 999px;
+  background: rgba(255, 254, 253, 0.68);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.button::after {
+  content: "→";
+  margin-left: 18px;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  background: variables.$color-white;
+}
+
+.section__action {
+  margin: 28px 0 0;
+  text-align: center;
+}
+
+.site-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  background: variables.$color-bg;
+  transition: opacity 0.75s ease, visibility 0.75s ease;
+}
+
+.site-loader__logo {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  width: min(220px, 54vw);
+  animation: loader-mark-breathe 1.35s ease both;
+}
+
+.site-loader__mark {
+  display: block;
+  overflow: hidden;
+  width: min(150px, 36vw);
+  aspect-ratio: 1;
+}
+
+.site-loader__mark img,
+.site-loader__text,
+.site-loader__text-svg {
+  width: 100%;
+}
+
+.site-loader__text {
+  display: block;
+  color: variables.$color-ink;
+}
+
+.site-loader__text-svg {
+  display: block;
+  height: auto;
+  overflow: visible;
+}
+
+.site-loader__text-svg path {
+  opacity: 0;
+}
+
+body.is-loaded .site-loader {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+body.is-loading {
+  overflow: hidden;
+}
+
+@keyframes loader-mark-breathe {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loader__text-svg path {
+    fill: currentColor;
+    opacity: 1;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: variables.$bp-mobile) {
+  .section {
+    width: min(100% - 24px, variables.$content);
+    padding: 48px 0;
+  }
+
+  .button {
+    min-height: 40px;
+    padding: 0 20px;
+    font-size: 0.82rem;
+  }
+
+  .button::after {
+    margin-left: 12px;
+  }
+}
